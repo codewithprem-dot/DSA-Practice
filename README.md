@@ -38,9 +38,12 @@ main.cpp → Local testing in VS Code
 
 Total Problems Solved: 1
 
-Problems Solved :
-Arrays
-   Two Sum
-     Approach: Brute Force
-     Time Complexity: O(n²)
-     Space Complexity: O(1)
+## Problems Solved
+
+### Arrays
+
+#### 1. Two Sum
+
+- **Approach:** Brute Force
+- **Time Complexity:** O(n²)
+- **Space Complexity:** O(1)
