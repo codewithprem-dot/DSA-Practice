@@ -27,7 +27,7 @@ main.cpp → Local testing in VS Code
 
 | Topic         | Problems Solved |
 | ------------- | --------------: |
-| Arrays        |               1 |
+| Arrays        |               2 |
 | Strings       |               0 |
 | Linked List   |               0 |
 | Binary Search |               0 |
@@ -36,7 +36,7 @@ main.cpp → Local testing in VS Code
 | Trees         |               0 |
 | Graphs        |               0 |
 
-Total Problems Solved: 1
+Total Problems Solved: 2
 
 ## Problems Solved
 
@@ -47,3 +47,13 @@ Total Problems Solved: 1
 - **Approach:** Brute Force
 - **Time Complexity:** O(n²)
 - **Space Complexity:** O(1)
+
+### 2. Median of Two Sorted Arrays
+
+**Topic:** Arrays / Binary Search
+
+**Approach:**  Binary Search with Partition
+
+**Time Complexity:**  O(log(min(m, n)))
+
+**Space Complexity:**  O(1)
