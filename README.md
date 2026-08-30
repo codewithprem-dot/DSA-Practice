@@ -50,10 +50,7 @@ Total Problems Solved: 2
 
 ### 2. Median of Two Sorted Arrays
 
-**Topic:** Arrays / Binary Search
-
-**Approach:**  Binary Search with Partition
-
-**Time Complexity:**  O(log(min(m, n)))
-
-**Space Complexity:**  O(1)
+- **Topic:** Arrays / Binary Search
+- **Approach:**  Binary Search with Partition
+- **Time Complexity:**  O(log(min(m, n)))
+- **Space Complexity:**  O(1)
