@@ -28,7 +28,7 @@ main.cpp → Local testing in VS Code
 | Topic         | Problems Solved |
 | ------------- | --------------: |
 | Arrays        |               2 |
-| Strings       |               0 |
+| Strings       |               1 |
 | Linked List   |               0 |
 | Binary Search |               0 |
 | Stack         |               0 |
@@ -36,7 +36,7 @@ main.cpp → Local testing in VS Code
 | Trees         |               0 |
 | Graphs        |               0 |
 
-Total Problems Solved: 2
+Total Problems Solved: 3
 
 ## Problems Solved
 
@@ -54,3 +54,10 @@ Total Problems Solved: 2
 - **Approach:**  Binary Search with Partition
 - **Time Complexity:**  O(log(min(m, n)))
 - **Space Complexity:**  O(1)
+
+### 3. Longest Substring Without Repeating Characters
+
+- **Topic:** Strings
+- **Approach:**  Sliding Window with Set
+- **Time Complexity:**  O(n)
+- **Space Complexity:**  O(n)
